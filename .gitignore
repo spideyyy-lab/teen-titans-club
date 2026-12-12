@@ -1,0 +1,24 @@
+# Python virtual environments & cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment variables & secrets
+.env
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# User uploaded sport images during runtime
+static/images/uploads/*
+!static/images/uploads/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
